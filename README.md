@@ -11,5 +11,5 @@
 </p>
 
 <!-- profile-signals:start -->
-<p align="center"><sub>Last 30 days · 73 hrs 26 mins coding · 56.15M WakaTime-tracked AI tokens</sub></p>
+<p align="center"><sub>Last 30 days · 50 hrs 35 mins coding · 45.22M WakaTime-tracked AI tokens</sub></p>
 <!-- profile-signals:end -->
